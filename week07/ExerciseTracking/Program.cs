@@ -6,13 +6,13 @@ class Program
     {
         List<Activity> activities = new List<Activity>();
 
-        Running running = new Running(new DateTime(13,10,2025), 30, 10);
+        Running running = new Running(new DateTime(2025, 10, 13), 30, 10);
         activities.Add(running);
 
-        StationaryBicycle stationaryBicycle = new StationaryBicycle(new DateTime(14,10,2025), 95, 30);
+        StationaryBicycle stationaryBicycle = new StationaryBicycle(new DateTime(2025, 10, 14), 95, 30);
         activities.Add(stationaryBicycle);
 
-        SwimmingLapPool swimmingLapPool = new SwimmingLapPool(new DateTime(15, 12, 2025), 45, 15);
+        SwimmingLapPool swimmingLapPool = new SwimmingLapPool(new DateTime(2024, 07, 09), 45, 15);
         activities.Add(swimmingLapPool);
 
         foreach(Activity activity in activities)
