@@ -27,6 +27,6 @@ public abstract class Activity
     }
     public string GetSummary()
     {
-        return $"{_date: dd MMM yyyy} - {GetName()} ({_lenghtActivity}) - Distance: {GetDistance()} Km - Speed: {GetSpeed()} - Pace: {GetPace()} min per km.";
+        return $"{_date: dd MMM yyyy} - {GetName()} ({_lenghtActivity} min) - Distance: {GetDistance()} Km - Speed: {GetSpeed()} - Pace: {GetPace()} min per km.";
     }
 }
